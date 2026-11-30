@@ -5,7 +5,7 @@ display_name_en: Bilingual Kids Picture Book and Bedtime Story Studio
 description: Turn a child's first name, a small fear and a comfort object into a 12-page bilingual picture book with a character-locked cover, two sample illustrations, read-aloud text and print-ready HTML/PDF. Use for bedtime stories, class books and family gifts. Does not collect sensitive child data or guarantee print color accuracy.
 description_zh: 输入孩子昵称、一个害怕的小事和一个安慰物，生成 12 页中英双语绘本：角色一致封面、2 张样页插画、亲子共读文本、可打印 HTML/PDF 与审计记录。不收集敏感儿童信息，不承诺印刷色差。
 description_en: Create a 12-page bilingual picture book from a child's nickname, a small fear and a comfort object, with a character-locked cover, two sample spreads, read-aloud text and print-ready HTML/PDF. No sensitive child data collection; no print color guarantee.
-version: 1.0.1
+version: 1.0.2
 author: "影脉科技（Harvey AI 工程与效率工坊）"
 examples_zh:
   - "给我 4 岁的女儿朵朵做一本 12 页双语绘本，她怕黑，用小狐狸和星星贴纸帮她入睡。"

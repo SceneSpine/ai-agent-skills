@@ -5,7 +5,7 @@ display_name_en: Commercial Campaign and Retail Poster Studio
 description: Turn one event brief into three commercial poster variants with real backgrounds, validated offer/date/venue hierarchy, exact pixels and editable SVG. Use for festival campaigns, product launches and local-store promotions. Does not guarantee sales or platform approval.
 description_zh: 一句话活动信息，生成节日大促、新品发布、门店促销三版商业海报：真实底图、完整信息层级、精确像素、HTML/SVG 可编辑；附广告法与小字检查。不承诺销量或平台过审。
 description_en: Create three commercial poster variants with real backgrounds, validated offer/date/venue hierarchy, exact pixels and editable SVG for festivals, launches and local stores. No sales or approval guarantee.
-version: 1.0.1
+version: 1.0.2
 author: "影脉科技（Harvey AI 工程与效率工坊）"
 examples_zh:
   - "12 月 12 日南京新街口店做咖啡买一送一，做三版节日、发布、门店风格的海报。"

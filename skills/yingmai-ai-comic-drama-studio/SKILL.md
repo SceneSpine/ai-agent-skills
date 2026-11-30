@@ -5,7 +5,7 @@ display_name_en: AI Comic Drama and Fiction Trailer Studio
 description: Turn a pasted story into a character-locked comic-drama storyboard with genre-specific panel grammar, dialogue, sound cues and reference-guided keyframes. Use for web-fiction trailers, micro-drama pitches and comic shorts. Produces real images, HTML/SVG boards and a video handoff; does not guarantee platform approval or audience response.
 description_zh: 粘贴一段小说或故事，提炼角色设定，按日漫/国漫/电影感生成角色一致的分镜关键帧、台词气泡、音效提示与可编辑分镜板；交付真实图片、HTML/SVG 和视频交接。不承诺流量或平台过审。
 description_en: Build a character bible, genre-aware panel plan, dialogue and sound cues, then generate reference-locked comic keyframes with editable HTML/SVG boards and a video handoff. No traffic or approval guarantee.
-version: 1.0.1
+version: 1.0.2
 author: "影脉科技（Harvey AI 工程与效率工坊）"
 examples_zh:
   - "把这段都市小说改成 6 格日漫风推文分镜，女主短发风衣，男主深灰西装，要有雨夜和反转。"
