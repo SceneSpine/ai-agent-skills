@@ -1,0 +1,43 @@
+{
+  "feedback": [
+    {
+      "id": "F1",
+      "account": "青枝",
+      "theme": "发票下载",
+      "severity": "high",
+      "evidence": "工单 F1 #2"
+    },
+    {
+      "id": "F2",
+      "account": "青枝",
+      "theme": "发票下载",
+      "severity": "medium",
+      "evidence": "回访 F2"
+    },
+    {
+      "id": "F3",
+      "account": "水棠",
+      "theme": "发票下载",
+      "severity": "medium",
+      "evidence": "工单 F3 #4"
+    },
+    {
+      "id": "F4",
+      "account": "水棠",
+      "theme": "出库提醒",
+      "severity": "low",
+      "evidence": "访谈 F4"
+    },
+    {
+      "id": "F5",
+      "account": "",
+      "theme": "",
+      "severity": "low",
+      "evidence": "调研 F5"
+    }
+  ],
+  "config": {
+    "escalate_accounts": 3,
+    "severity_threshold": "high"
+  }
+}

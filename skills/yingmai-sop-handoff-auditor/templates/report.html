@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<style>
+:root{color-scheme:light;--ink:#162b36;--sub:#415a64;--line:#d5e0e2;--tone:#087669;--surface:#f4f8f7}*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{padding:54px 6vw 38px;max-width:1440px;margin:auto}header{padding:28px 34px 24px;background:#112e36;color:#fff;border-radius:16px 16px 0 0}
+.brand{font-size:13px;letter-spacing:.09em;color:#a9f1d8;margin:0}h1{font-size:clamp(27px,4vw,44px);margin:8px 0 4px;line-height:1.15}header p:last-child{margin:8px 0 0;color:#dbefee}
+.metrics{display:flex;background:white;border:1px solid var(--line);border-top:0;margin-bottom:22px;border-radius:0 0 16px 16px}.metrics div{flex:1;padding:11px 25px;display:flex;align-items:center;gap:10px}.metrics div+div{border-left:1px solid var(--line)}.metrics strong{font-size:28px;color:var(--tone)}.metrics span{color:var(--sub);white-space:nowrap}
+.panel{border:1px solid var(--line);border-radius:12px;overflow:auto;background:white}table{border-collapse:collapse;width:100%;min-width:620px;font-size:15px;table-layout:auto}th,td{text-align:left;vertical-align:top;padding:10px 13px;overflow-wrap:anywhere}th{background:#e6f0ef;color:#204449;white-space:nowrap}tr+tr td{border-top:1px solid #e1eaea}tr:nth-child(even) td{background:#fafcfc}.status{display:inline-block;font-size:13px;font-weight:650;border-radius:12px;padding:1px 7px;white-space:nowrap}.risk{background:#ffe4db;color:#932c14}.check{background:#fff0cd;color:#725003}.ok{background:#dff3e8;color:#166240}footer{font-size:13px;color:var(--sub);overflow-wrap:anywhere;margin-top:14px;display:flex;justify-content:space-between;gap:12px}@media print{main{padding:0}body{background:white}table{min-width:auto}.panel{overflow:visible}tr{break-inside:avoid}}@media(max-width:600px){main{padding:14px}header{padding:20px}th,td{padding:9px 10px}.metrics div{padding:8px 11px}footer{display:block}}
+</style>
+<main>
+<header><p class="brand">影脉科技 · HARVEY AI 工程与效率工坊</p><h1>$title</h1><p>$caption</p></header>
+<section aria-label="状态汇总" class="metrics">$metrics</section>
+<section aria-label="业务明细" class="panel"><table><thead><tr>$headers</tr></thead><tbody>$rows</tbody></table></section>
+<footer><span>$source</span><span>$name</span></footer>
+</main>
+</html>

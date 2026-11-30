@@ -1,0 +1,45 @@
+{
+  "skill": "yingmai-competitor-evidence-radar",
+  "columns": [
+    "状态",
+    "竞品／功能／范围",
+    "近期结论",
+    "最新核查",
+    "可复核来源",
+    "核查发现"
+  ],
+  "rows": [
+    [
+      "check",
+      "丙产品 / 批量导出 / 基础版",
+      "未验证",
+      "2026-11-28",
+      "V4 https://example.com/c/spec",
+      "缺少新鲜有效证据"
+    ],
+    [
+      "check",
+      "乙产品 / 批量导出 / 基础版",
+      "未验证",
+      "2026-08-12",
+      "V3 https://example.com/b/spec",
+      "缺少新鲜有效证据"
+    ],
+    [
+      "risk",
+      "甲产品 / 批量导出 / 专业版",
+      "冲突",
+      "2026-11-28",
+      "V1 https://example.com/a/spec；V2 https://example.com/a/help",
+      "同范围证据冲突"
+    ],
+    [
+      "ok",
+      "甲产品 / 权限审计 / 企业版",
+      "支持",
+      "2026-11-27",
+      "V5 https://example.com/a/audit",
+      "提交前核对原文"
+    ]
+  ]
+}

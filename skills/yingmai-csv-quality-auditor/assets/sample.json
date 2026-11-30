@@ -1,0 +1,55 @@
+{
+  "records": [
+    {
+      "partner": "A10",
+      "month": "2026-11-01",
+      "amount": "22.50",
+      "stage": "active"
+    },
+    {
+      "partner": "A10",
+      "month": "2026-11-01",
+      "amount": "9.90",
+      "stage": "active"
+    },
+    {
+      "partner": "C04",
+      "month": "2026-11-01",
+      "amount": "cash",
+      "stage": "inactive"
+    },
+    {
+      "partner": "S02",
+      "month": "2026-11-01",
+      "amount": "20",
+      "stage": "active"
+    },
+    {
+      "partner": "",
+      "month": "2026-11-02",
+      "amount": "36",
+      "stage": "unlisted"
+    }
+  ],
+  "config": {
+    "keys": [
+      "partner",
+      "month"
+    ],
+    "fields": {
+      "month": {
+        "type": "date"
+      },
+      "amount": {
+        "required": true,
+        "type": "decimal"
+      },
+      "stage": {
+        "choices": [
+          "active",
+          "inactive"
+        ]
+      }
+    }
+  }
+}

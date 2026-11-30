@@ -1,0 +1,56 @@
+{
+  "orders": [
+    {
+      "order_id": "O101",
+      "currency": "CNY",
+      "gross": "260",
+      "refund": "20",
+      "fees": "15"
+    },
+    {
+      "order_id": "O102",
+      "currency": "CNY",
+      "gross": "120",
+      "refund": "0",
+      "fees": "4"
+    },
+    {
+      "order_id": "O103",
+      "currency": "CNY",
+      "gross": "180",
+      "refund": "0",
+      "fees": "6"
+    }
+  ],
+  "payouts": [
+    {
+      "line_id": "L1",
+      "order_id": "O101",
+      "currency": "CNY",
+      "amount": "200"
+    },
+    {
+      "line_id": "L2",
+      "order_id": "O101",
+      "currency": "CNY",
+      "amount": "25"
+    },
+    {
+      "line_id": "L3",
+      "order_id": "O102",
+      "currency": "CNY",
+      "amount": "112"
+    },
+    {
+      "line_id": "L4",
+      "order_id": "O999",
+      "currency": "CNY",
+      "amount": "230"
+    }
+  ],
+  "config": {
+    "tolerances": {
+      "CNY": "0.01"
+    }
+  }
+}

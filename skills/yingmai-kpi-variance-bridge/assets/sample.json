@@ -1,0 +1,28 @@
+{
+  "segments": [
+    {
+      "segment": "旗舰店",
+      "target": "10000",
+      "actual": "8600"
+    },
+    {
+      "segment": "分销",
+      "target": "5000",
+      "actual": "5300"
+    },
+    {
+      "segment": "线下",
+      "target": "3000",
+      "actual": "2900"
+    },
+    {
+      "segment": "新渠道",
+      "target": "0",
+      "actual": "500"
+    }
+  ],
+  "config": {
+    "precision_alert_pct": "0.1",
+    "direction": "higher"
+  }
+}

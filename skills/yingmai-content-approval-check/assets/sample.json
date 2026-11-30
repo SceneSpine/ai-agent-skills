@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "id": "文案 A",
+      "revision": "v3",
+      "rights_evidence": "授权记录 H7"
+    },
+    {
+      "id": "海报 B",
+      "revision": "v2",
+      "rights_evidence": ""
+    },
+    {
+      "id": "活动页 C",
+      "revision": "v1",
+      "rights_evidence": "授权记录 H9"
+    },
+    {
+      "id": "复盘邮件 D",
+      "revision": "v1",
+      "rights_evidence": "内容自有档案"
+    }
+  ],
+  "approvals": [
+    {
+      "asset_id": "文案 A",
+      "revision": "v3",
+      "role": "运营",
+      "result": "approved",
+      "evidence": "审批 1"
+    },
+    {
+      "asset_id": "文案 A",
+      "revision": "v2",
+      "role": "品牌",
+      "result": "approved",
+      "evidence": "审批 2"
+    },
+    {
+      "asset_id": "海报 B",
+      "revision": "v2",
+      "role": "品牌",
+      "result": "rejected",
+      "evidence": "审批 3"
+    },
+    {
+      "asset_id": "活动页 C",
+      "revision": "v1",
+      "role": "品牌",
+      "result": "approved",
+      "evidence": "审批 4"
+    },
+    {
+      "asset_id": "活动页 C",
+      "revision": "v1",
+      "role": "运营",
+      "result": "approved",
+      "evidence": "审批 5"
+    },
+    {
+      "asset_id": "复盘邮件 D",
+      "revision": "v1",
+      "role": "运营",
+      "result": "pending",
+      "evidence": "审批 6"
+    }
+  ],
+  "config": {
+    "required_roles": [
+      "运营",
+      "品牌"
+    ]
+  }
+}

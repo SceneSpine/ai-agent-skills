@@ -1,0 +1,67 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "退款覆盖所有订单"
+    },
+    {
+      "id": "C2",
+      "claim": "签收需登记"
+    },
+    {
+      "id": "C3",
+      "claim": "门店可线下退款"
+    },
+    {
+      "id": "C4",
+      "claim": "隔日汇总"
+    }
+  ],
+  "citations": [
+    {
+      "claim_id": "C1",
+      "source": "操作手册",
+      "anchor": "§4.1",
+      "stance": "supports",
+      "excerpt": "全部普通订单适用"
+    },
+    {
+      "claim_id": "C1",
+      "source": "例外单",
+      "anchor": "§2",
+      "stance": "contradicts",
+      "excerpt": "定制单须单独核验"
+    },
+    {
+      "claim_id": "C2",
+      "source": "仓库规范",
+      "anchor": "§3.2",
+      "stance": "supports",
+      "excerpt": "到货当日登记"
+    },
+    {
+      "claim_id": "C2",
+      "source": "培训讲义",
+      "anchor": "P8",
+      "stance": "supports",
+      "excerpt": "所有签收均登记"
+    },
+    {
+      "claim_id": "C4",
+      "source": "值班纪要",
+      "anchor": "2026-11-20",
+      "stance": "supports",
+      "excerpt": "次日进行汇总"
+    },
+    {
+      "claim_id": "C4",
+      "source": "值班纪要",
+      "anchor": "2026-11-20",
+      "stance": "supports",
+      "excerpt": "次日进行汇总"
+    }
+  ],
+  "config": {
+    "min_sources": 2
+  }
+}
