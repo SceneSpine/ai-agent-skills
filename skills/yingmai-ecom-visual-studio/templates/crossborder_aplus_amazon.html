@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>{{HEADLINE}} - Cross-Border A+ Infographic</title>
+<style>
+  :root {
+    --accent: {{ACCENT_COLOR}};
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1600px;
+    height: 1600px;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", sans-serif;
+  }
+  .canvas {
+    width: 1600px;
+    height: 1600px;
+    background: #F8FAFC;
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    padding: 64px;
+    gap: 52px;
+  }
+  .visual-pane {
+    position: relative;
+    border-radius: 36px;
+    overflow: hidden;
+    background: #FFFFFF;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  }
+  .visual-pane img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .spec-pane {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px 0;
+  }
+  .brand-eyebrow {
+    display: inline-block;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 18px;
+  }
+  .infographic-title {
+    font-size: 66px;
+    font-weight: 900;
+    color: #0F172A;
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+  .infographic-sub {
+    font-size: 30px;
+    color: #475569;
+    line-height: 1.45;
+    font-weight: 500;
+  }
+  .feature-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: 32px 0;
+  }
+  .f-card {
+    background: #FFFFFF;
+    border: 2px solid #E2E8F0;
+    border-radius: 24px;
+    padding: 28px 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  }
+  .f-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: var(--accent);
+    color: #FFFFFF;
+    font-size: 30px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .f-text {
+    font-size: 32px;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.3;
+  }
+  .cert-footer {
+    background: #0F172A;
+    color: #FFFFFF;
+    border-radius: 24px;
+    padding: 28px 34px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .cert-footer .left {
+    font-size: 26px;
+    font-weight: 600;
+    color: #CBD5E1;
+  }
+  .cert-footer .right {
+    font-size: 36px;
+    font-weight: 900;
+    color: #FACC15;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas" id="render-root">
+    <div class="visual-pane">
+      <img src="{{BG_IMAGE}}" alt="Product Feature View" />
+    </div>
+    <div class="spec-pane">
+      <div>
+        <span class="brand-eyebrow">{{BRAND_TAG}}</span>
+        <h1 class="infographic-title">{{HEADLINE}}</h1>
+        <p class="infographic-sub">{{SUBHEAD}}</p>
+      </div>
+
+      <div class="feature-stack">
+        <div class="f-card"><div class="f-icon">01</div><div class="f-text">{{BADGE_1}}</div></div>
+        <div class="f-card"><div class="f-icon">02</div><div class="f-text">{{BADGE_2}}</div></div>
+        <div class="f-card"><div class="f-icon">03</div><div class="f-text">{{BADGE_3}}</div></div>
+      </div>
+
+      <div class="cert-footer">
+        <span class="left">{{PRICE_LABEL}}</span>
+        <span class="right">{{PRICE_VAL}}</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

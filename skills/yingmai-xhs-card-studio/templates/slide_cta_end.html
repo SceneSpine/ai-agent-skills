@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>{{CTA_TITLE}}</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1440px; overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .canvas {
+    width: 1080px; height: 1440px; padding: 96px 76px;
+    background: {{SLIDE_BG}}; color: {{SLIDE_TEXT}};
+    display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  }
+  .card {
+    width: 100%; background: {{ITEM_BG}}; border: 3px solid {{ITEM_BORDER}};
+    border-radius: 36px; padding: 90px 64px;
+  }
+  .badge {
+    display: inline-block; background: {{ACCENT_BG}}; color: {{ACCENT_TEXT}};
+    padding: 12px 30px; border-radius: 999px; font-size: 28px; font-weight: 800; margin-bottom: 36px;
+  }
+  h2 { font-size: 64px; font-weight: 900; line-height: 1.25; margin-bottom: 28px; }
+  p { font-size: 34px; line-height: 1.6; opacity: 0.82; font-weight: 600; margin-bottom: 52px; }
+  .actions { display: flex; justify-content: center; gap: 26px; }
+  .act {
+    padding: 20px 36px; border-radius: 20px; border: 2.5px solid {{ITEM_BORDER}};
+    font-size: 30px; font-weight: 800; background: {{SLIDE_BG}};
+  }
+</style>
+</head>
+<body>
+  <div class="canvas" id="render-root">
+    <div class="card">
+      <div class="badge">✦ SUMMARY &amp; NEXT</div>
+      <h2>{{CTA_TITLE}}</h2>
+      <p>{{CTA_SUBTITLE}}</p>
+      <div class="actions">
+        <div class="act">❤️ 点赞鼓励</div>
+        <div class="act">⭐ 收藏备用</div>
+        <div class="act">💬 评论交流</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>{{HEADING}}</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1080px; height: 1440px; overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .canvas {
+    width: 1080px; height: 1440px; padding: 84px 74px;
+    background: {{SLIDE_BG}}; color: {{SLIDE_TEXT}};
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-bottom: 28px; border-bottom: 3px solid {{DIVIDER}};
+  }
+  .step-tag {
+    background: {{ACCENT_BG}}; color: {{ACCENT_TEXT}};
+    padding: 10px 26px; border-radius: 12px; font-size: 28px; font-weight: 900;
+  }
+  .page-num { font-size: 28px; font-weight: 800; opacity: 0.55; }
+  .heading {
+    font-size: 66px; font-weight: 900; line-height: 1.25; margin: 44px 0 36px;
+  }
+  .bullets { display: flex; flex-direction: column; gap: 28px; flex: 1; }
+  .bullet-item {
+    background: {{ITEM_BG}}; border: 2.5px solid {{ITEM_BORDER}};
+    border-radius: 24px; padding: 34px 38px;
+    display: flex; align-items: flex-start; gap: 22px;
+    font-size: 36px; font-weight: 700; line-height: 1.48;
+  }
+  .dot {
+    width: 18px; height: 18px; border-radius: 50%; background: {{ACCENT_BG}};
+    margin-top: 18px; flex-shrink: 0;
+  }
+  .tip-box {
+    background: {{TIP_BG}}; color: {{TIP_TEXT}};
+    border-radius: 24px; padding: 32px 38px;
+    font-size: 30px; font-weight: 700; line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas" id="render-root">
+    <div>
+      <div class="header">
+        <span class="step-tag">{{TAG}}</span>
+        <span class="page-num">{{PAGE_INDICATOR}}</span>
+      </div>
+      <h2 class="heading">{{HEADING}}</h2>
+      <div class="bullets">{{BULLETS_HTML}}</div>
+    </div>
+    <div class="tip-box">💡 实测小贴士：{{TIP}}</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<title>{{HEADLINE}} - 高点击率利益点主图</title>
+<style>
+  :root {
+    --accent: {{ACCENT_COLOR}};
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 1200px;
+    height: 1200px;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .canvas {
+    width: 1200px;
+    height: 1200px;
+    position: relative;
+    overflow: hidden;
+    background: #FFF9F2;
+  }
+  .bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .top-banner {
+    position: absolute;
+    top: 36px;
+    left: 44px;
+    right: 44px;
+    background: linear-gradient(135deg, #111318 0%, #272B36 100%);
+    border: 3px solid #F4C542;
+    border-radius: 26px;
+    padding: 22px 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 14px 32px rgba(0,0,0,0.28);
+  }
+  .banner-left {
+    color: #FFFFFF;
+  }
+  .kicker-tag {
+    display: inline-block;
+    background: #F4C542;
+    color: #111318;
+    font-size: 22px;
+    font-weight: 900;
+    padding: 4px 16px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  .main-title {
+    font-size: 62px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+    line-height: 1.12;
+    color: #FFFFFF;
+  }
+  .sub-title {
+    font-size: 28px;
+    color: #FDE68A;
+    font-weight: 700;
+    margin-top: 6px;
+  }
+  .floating-tags {
+    position: absolute;
+    left: 48px;
+    top: 290px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .f-tag {
+    background: rgba(255, 255, 255, 0.95);
+    border-left: 10px solid var(--accent);
+    padding: 16px 26px;
+    border-radius: 0 18px 18px 0;
+    font-size: 30px;
+    font-weight: 800;
+    color: #111318;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+  }
+  .bottom-cta {
+    position: absolute;
+    bottom: 40px;
+    left: 44px;
+    right: 44px;
+    height: 132px;
+    background: var(--accent);
+    border-radius: 24px;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FFFFFF;
+    box-shadow: 0 14px 32px rgba(0,0,0,0.26);
+  }
+  .cta-promise {
+    font-size: 36px;
+    font-weight: 800;
+  }
+  .cta-price-box {
+    background: #FFFFFF;
+    color: var(--accent);
+    padding: 14px 32px;
+    border-radius: 18px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .cta-price-box .lbl {
+    font-size: 24px;
+    font-weight: 800;
+    color: #111318;
+  }
+  .cta-price-box .num {
+    font-size: 48px;
+    font-weight: 900;
+  }
+</style>
+</head>
+<body>
+  <div class="canvas" id="render-root">
+    <img class="bg-img" src="{{BG_IMAGE}}" alt="Product Scene" />
+
+    <div class="top-banner">
+      <div class="banner-left">
+        <span class="kicker-tag">{{BRAND_TAG}}</span>
+        <h1 class="main-title">{{HEADLINE}}</h1>
+        <p class="sub-title">{{SUBHEAD}}</p>
+      </div>
+    </div>
+
+    <div class="floating-tags">
+      <div class="f-tag">✓ {{BADGE_1}}</div>
+      <div class="f-tag">✓ {{BADGE_2}}</div>
+    </div>
+
+    <div class="bottom-cta">
+      <div class="cta-promise">⚡ {{BADGE_3}}</div>
+      <div class="cta-price-box">
+        <span class="lbl">{{PRICE_LABEL}}</span>
+        <span class="num">{{PRICE_VAL}}</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
