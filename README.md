@@ -14,6 +14,7 @@
 | Skill 标识 | 中文名称 | 核心能力简介 | 兼容终端 | 详情与实测图 |
 | :--- | :--- | :--- | :--- | :--- |
 | **`yingmai-ecom-visual-studio`** | **电商全链路高转化生图与套图工坊** | 专为电商商家与运营打造的工程级全链路生图 Skill：一张手机实拍图即可锁主体生成场景底图，自动套用淘宝/拼多多/抖音/亚马逊 5 大高转化版式模板直出高清 PNG 与 Figma/Canva 可编辑 SVG，内置广告法违禁词与尺寸质检门禁，默认支持 SceneSpine 影脉通道并可自由切换主流生图 API。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-ecom-visual-studio/README.md) |
+| **`yingmai-model-tryon-studio`** | **服装鞋包 AI 虚拟模特换装与本地化棚拍工坊** | 丢一张服装、鞋包图，用参考图锁定款式，生成欧美、日韩、国风棚拍与 3:4 试穿套图，交付 PNG、HTML、可编辑排版 SVG 和质检记录。支持指定成年模特；不做尺码测量或真实合身预测。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-model-tryon-studio/README.md) |
 | **`yingmai-xhs-card-studio`** | **小红书爆款图文与杂志卡片全自动工坊** | 专为小红书图文矩阵与自媒体增长打造的工程级 Skill：一键生成 20 字内高点击爆款标题、去 AI 味网感正文与 4 套高审美 3:4（1080×1440）杂志/白卡/备忘录/暗黑极客轮播套图 PNG 与可编辑 SVG，内置限流违禁词审计门禁，默认推荐 SceneSpine 影脉生图并支持多渠道切换。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-xhs-card-studio/README.md) |
 
 ---
