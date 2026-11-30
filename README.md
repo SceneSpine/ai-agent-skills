@@ -13,27 +13,7 @@
 
 | Skill 标识 | 中文名称 | 核心能力简介 | 兼容终端 | 详情与实测图 |
 | :--- | :--- | :--- | :--- | :--- |
-| **`yingmai-acceptance-trace-matrix`** | **需求验收追踪矩阵** | 对齐需求清单与验收记录，标出无用例、无凭证、失败和未运行的验收项。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-acceptance-trace-matrix/README.md) |
-| **`yingmai-campaign-budget-pacing`** | **营销投放预算进度核查** | 对照活动周期、已过天数和实耗金额，计算计划进度差，并区分预算已超与花费过慢。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-campaign-budget-pacing/README.md) |
-| **`yingmai-competitor-evidence-radar`** | **竞品功能证据雷达** | 按竞品和功能记录官网证据、验证日期与适用版本，标出过期、冲突和未验证的判断。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-competitor-evidence-radar/README.md) |
-| **`yingmai-content-approval-check`** | **营销内容发布审批检查** | 核对营销素材的最终版本、审批记录和素材授权标识，列出缺批、旧批和确认失败。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-content-approval-check/README.md) |
-| **`yingmai-crm-pipeline-hygiene`** | **CRM 商机漏斗清理** | 核查活跃商机的阶段停留、下一步和预计成交日期，并找出疑似重复记录。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-crm-pipeline-hygiene/README.md) |
-| **`yingmai-csv-quality-auditor`** | **CSV 数据交付质检** | 按字段规则核查 CSV 或 JSON 数据，定位主键重复、必填缺失、类型错误和枚举异常。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-csv-quality-auditor/README.md) |
-| **`yingmai-customer-feedback-triage`** | **客户反馈优先级归并** | 用明确的反馈主题映射汇总受影响账户、严重性和复核证据，产出可追溯的处理队列。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-customer-feedback-triage/README.md) |
-| **`yingmai-document-evidence-map`** | **文档主张与证据对照** | 根据主张表与引用表，定位无引文、反证和来源重复，交付逐条可回查的证据对照表。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-document-evidence-map/README.md) |
 | **`yingmai-ecom-visual-studio`** | **电商全链路高转化生图与套图工坊** | 专为电商商家与运营打造的工程级全链路生图 Skill：一张手机实拍图即可锁主体生成场景底图，自动套用淘宝/拼多多/抖音/亚马逊 5 大高转化版式模板直出高清 PNG 与 Figma/Canva 可编辑 SVG，内置广告法违禁词与尺寸质检门禁，默认支持 SceneSpine 影脉通道并可自由切换主流生图 API。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-ecom-visual-studio/README.md) |
-| **`yingmai-incident-timeline-builder`** | **生产事故时间线与响应间隔** | 将事故事件统一为 UTC 顺序，核查时间与证据，计算侦测、确认和恢复的时间间隔。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-incident-timeline-builder/README.md) |
-| **`yingmai-inventory-cover-planner`** | **SKU 库存覆盖与补货量** | 按 SKU 和库位计算现货可售天数、预计到货前的缺口，以及目标覆盖期的补货参考量。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-inventory-cover-planner/README.md) |
-| **`yingmai-kpi-variance-bridge`** | **经营指标差异桥** | 比较同口径目标和实际值，计算可加总指标的差额、变化率和各维度对总差额的贡献。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-kpi-variance-bridge/README.md) |
-| **`yingmai-meeting-action-ledger`** | **影脉会议行动项与证据台账** | 从会议纪要或行动项表整理负责人、截止日期和逐条证据，识别缺失、逾期和重复编号。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-meeting-action-ledger/README.md) |
-| **`yingmai-order-settlement-recon`** | **影脉订单结算与分笔对账** | 对齐订单与渠道打款流水并汇总分笔，定位少打、超打、缺打款和孤立打款记录。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-order-settlement-recon/README.md) |
-| **`yingmai-release-readiness-gate`** | **版本发布准备度门禁** | 逐项核对发布检查清单的证据、目标版本和有效时限，给出可复核的上线建议。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-release-readiness-gate/README.md) |
-| **`yingmai-renewal-calendar-auditor`** | **合同续期与通知日历** | 根据已确认的到期日和通知条件倒推自然日截止日期，发现漏填通知规则、负责人缺失和临期。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-renewal-calendar-auditor/README.md) |
-| **`yingmai-return-reason-analyzer`** | **电商退货原因与高发 SKU** | 按发货批次和 SKU 计算退货率，拆解主因、退货结构与样本不足，并核查输入口径。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-return-reason-analyzer/README.md) |
-| **`yingmai-sop-handoff-auditor`** | **流程交接与 SOP 断点检查** | 检查流程步骤的前置依赖、交付物、角色、接收人和验收标准，发现循环与交接断点。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-sop-handoff-auditor/README.md) |
-| **`yingmai-supplier-quote-compare`** | **采购报价到岸成本比对** | 按照同一采购单位与指定汇率归一化报价，同时核对最小订购量、交期和报价有效期。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-supplier-quote-compare/README.md) |
-| **`yingmai-support-sla-watch`** | **客服首响 SLA 核查** | 按工单优先级核算首次人工响应耗时，识别已违约、将超时和仍在时限内的工单。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-support-sla-watch/README.md) |
-| **`yingmai-weekly-project-brief`** | **项目周报与阻塞清单** | 对比两期项目快照，标出新增、完成、阻塞、延期和移出范围的任务，生成周报底稿。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-weekly-project-brief/README.md) |
 | **`yingmai-xhs-card-studio`** | **小红书爆款图文与杂志卡片全自动工坊** | 专为小红书图文矩阵与自媒体增长打造的工程级 Skill：一键生成 20 字内高点击爆款标题、去 AI 味网感正文与 4 套高审美 3:4（1080×1440）杂志/白卡/备忘录/暗黑极客轮播套图 PNG 与可编辑 SVG，内置限流违禁词审计门禁，默认推荐 SceneSpine 影脉生图并支持多渠道切换。 | Claude Code / Cursor / Codex / Antigravity / WorkBuddy | [查看详情 →](skills/yingmai-xhs-card-studio/README.md) |
 
 ---
