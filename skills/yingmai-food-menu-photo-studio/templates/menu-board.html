@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{DISH}} · 高食欲点餐视觉</title>
+<style>
+:root{--bg:#191612;--cream:#fff7ea;--muted:#c9bead;--gold:#f2b544;--line:#40392e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;width:1800px;min-height:1400px;padding:58px 64px}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:30px}
+.kicker{font-size:15px;letter-spacing:.28em;color:var(--gold);margin-bottom:18px}
+h1{font-family:"Songti SC",Georgia,serif;font-size:76px;line-height:.95;font-weight:500;margin:0;letter-spacing:-.03em}
+.meta{text-align:right;font-size:17px;line-height:1.8;color:var(--muted)}.meta b{font-size:56px;color:var(--gold);font-family:Georgia,serif;font-weight:500}
+main{display:grid;grid-template-columns:1fr 1.7fr 1fr 1fr;gap:24px;margin-top:34px;align-items:start}
+section img{width:100%;display:block;background:#2a241d}.source img{height:300px;object-fit:cover}.hero img{height:610px;object-fit:cover}
+section:not(.source):not(.hero) img{height:340px;object-fit:cover}
+.eyebrow{font-size:13px;letter-spacing:.18em;color:var(--gold);margin-bottom:12px}
+h2{font-family:"Songti SC",Georgia,serif;font-size:38px;margin:18px 0 2px;font-weight:500}.price{font:42px Georgia,serif;color:var(--gold)}
+h3{font-size:22px;font-weight:500;margin:16px 0 8px}p{font-size:15px;line-height:1.7;color:var(--muted);margin:0}
+footer{margin-top:38px;border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;color:var(--muted);font-size:14px}
+.note{font-size:13px;color:#8f8577;margin-top:16px}
+@media(max-width:900px){body{width:100%;padding:22px}h1{font-size:44px}.meta b{font-size:36px}header{display:block}.meta{text-align:left;margin-top:18px}main{grid-template-columns:1fr 1fr}.hero img,.source img,section img{height:auto}}
+@media(max-width:560px){main{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div><div class="kicker">YINGMAI / FOOD MENU STUDIO</div><h1>{{DISH}}</h1><p>{{CATEGORY}} · {{PLATFORM}} 点餐视觉</p></div><div class="meta">建议售价<br><b>{{PRICE}}</b><br>图片用量另计</div></header>
+<main>{{PANELS}}</main>
+<div class="note">菜品图片为 AI 商业视觉示意；实际出品、份量、配料与过敏原以门店菜单为准。文字和价签由矢量排版生成，避免图内错字。</div>
+<footer><span>影脉科技 · Harvey AI 工程与效率工坊</span><span>原图参考 / 高食欲布光 / 缩略图适配 / 矢量价签</span></footer>
+</body></html>

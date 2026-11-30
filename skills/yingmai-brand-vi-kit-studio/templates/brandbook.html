@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{BRAND}} · Brand System</title>
+<style>
+:root{--ink:#191c18;--paper:#f4f1ea;--line:#d8d2c6;--muted:#6d7269}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;width:1800px;min-height:1400px;padding:54px 66px}
+header{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:28px}
+.kicker{font-size:15px;letter-spacing:.28em;color:var(--muted);margin-bottom:18px}
+h1{font-family:"Songti SC",Georgia,serif;font-size:92px;line-height:.9;font-weight:500;letter-spacing:-.04em;margin:0}
+.meta{font-size:18px;line-height:1.7;color:var(--muted);text-align:right}.meta b{color:var(--ink);font-weight:500}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+figure{margin:0}figure img{width:100%;height:430px;object-fit:cover;display:block;background:#e5e0d7}
+figcaption{display:flex;justify-content:space-between;margin-top:12px;font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px}
+.system{display:grid;grid-template-columns:2fr 1fr;gap:46px;margin-top:28px}
+.swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.swatch{height:188px;border-radius:8px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid rgba(0,0,0,.06)}
+.swatch b{font-size:16px;font-weight:600}.swatch span{font:13px/1.2 Arial}.swatch small{font-size:11px;line-height:1.45;opacity:.82}
+.type{border-left:1px solid var(--line);padding-left:34px}.type h2{font-size:22px;font-weight:500;margin:0 0 15px}
+.type p{font-size:15px;line-height:1.75;color:var(--muted);margin:0 0 12px}.type .specimen{font-family:"Songti SC",Georgia,serif;font-size:48px;margin:10px 0 20px}
+footer{display:flex;justify-content:space-between;margin-top:24px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--muted)}
+@media(max-width:900px){body{width:100%;padding:24px}h1{font-size:54px}header,.system{grid-template-columns:1fr;gap:24px}.meta{text-align:left}main{grid-template-columns:1fr}figure img{height:auto}.swatches{grid-template-columns:1fr 1fr}.type{border:0;padding:0}}
+</style></head>
+<body>
+<header><div><div class="kicker">BRAND SYSTEM / IDENTITY KIT</div><h1>{{BRAND}}</h1></div>
+<div class="meta"><b>{{STYLE}}</b><br>{{BRIEF}}<br>品牌符号 · 色彩 · 字体 · 包装 · 办公物料</div></header>
+<main>{{CARDS}}</main>
+<section class="system"><div><h2 style="font-size:20px;font-weight:500;margin:0 0 15px">Colour System / 品牌色卡</h2><div class="swatches">{{SWATCHES}}</div></div>
+<div class="type"><h2>Typography</h2><div class="specimen">Aa 品牌</div><p>中文：{{CN_TYPE}}<br>英文：{{EN_TYPE}}</p><p>标题字距 0.02em，正文行高 1.7；正文不使用全大写长句。Logo 安全空间为符号高度的 1 倍，数字最小 24px，印刷最小 18mm。</p></div></section>
+<footer><span>影脉科技 · Harvey AI 工程与效率工坊</span><span>AI identity concept / trademark search still required</span></footer>
+</body></html>

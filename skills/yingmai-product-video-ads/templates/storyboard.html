@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{PRODUCT}} · 15s Product Ad Storyboard</title>
+<style>
+:root{--bg:#101315;--cream:#f6f1e6;--muted:#aaa59a;--gold:#d2b26e;--line:#34362f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;width:1800px;min-height:1400px;padding:50px 56px}
+header{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:24px}
+.kicker{font-size:14px;letter-spacing:.28em;color:var(--gold);margin-bottom:16px}
+h1{font-family:"Songti SC",Georgia,serif;font-size:58px;line-height:1;font-weight:500;margin:0;letter-spacing:-.03em}
+.brief{max-width:510px;text-align:right;font-size:16px;line-height:1.7;color:var(--muted)}
+main{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+section{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:start}
+.time{position:absolute;font-size:13px;color:var(--gold);margin-top:8px}section img{grid-row:span 6;width:300px;height:533px;object-fit:cover;background:#222}
+.cap{font-family:"Songti SC",Georgia,serif;font-size:24px;line-height:1.4;color:#fff}
+h3{font-size:16px;color:var(--gold);margin:14px 0 0;font-weight:500}p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}small{font-size:12px;color:#77736c;margin-top:12px}
+.timeline{display:grid;grid-template-columns:3fr 3fr 4fr;margin-top:30px;border-top:1px solid var(--line);padding-top:10px;color:var(--muted);font-size:13px}.timeline div:nth-child(1){border-top:4px solid var(--gold);padding-top:9px}.timeline div:nth-child(2){border-top:4px solid #8fa893;padding-top:9px}.timeline div:nth-child(3){border-top:4px solid #c68d63;padding-top:9px}
+.voice{margin-top:25px;border-top:1px solid var(--line);padding-top:18px;display:grid;grid-template-columns:1.3fr 1fr;gap:24px;font-size:14px;line-height:1.75;color:var(--muted)}
+footer{display:flex;justify-content:space-between;margin-top:26px;color:#77736c;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:900px){body{width:100%;padding:22px}h1{font-size:38px}header{display:block}.brief{text-align:left;margin-top:18px}main{grid-template-columns:1fr}section{grid-template-columns:130px 1fr}section img{width:130px;height:231px}.voice{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div><div class="kicker">YINGMAI / PRODUCT AD STORYBOARD</div><h1>{{PRODUCT}} · 15 秒三镜脚本</h1></div><div class="brief">{{BRIEF}}<br><br>{{STATUS}}</div></header>
+<main>{{SHOTS}}</main>
+<div class="timeline"><div>0–3s · HOOK</div><div>3–9s · PROOF</div><div>9–15s · CTA</div></div>
+<div class="voice"><div><b style="color:var(--cream);font-weight:500">口播 / Voiceover</b><br>{{VOICE}}</div><div>关键帧：3 张真实 9:16 图；视频：未提交、未生成。价格与异步任务交接见 <code>video-job-payload.json</code>，需人工授权后执行。</div></div>
+<footer><span>影脉科技 · Harvey AI 工程与效率工坊</span><span>Storyboard only · no MP4</span></footer>
+</body></html>

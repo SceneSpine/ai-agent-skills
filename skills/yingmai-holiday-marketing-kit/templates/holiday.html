@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{BRAND}} · {{CAMPAIGN}}</title>
+<style>
+:root{--p0:{{P0}};--p1:{{P1}};--p2:{{P2}}}
+*{box-sizing:border-box}html,body{margin:0;background:var(--p2);font-family:"PingFang SC","Noto Sans SC",sans-serif}
+.canvas{width:{{W}}px;height:{{H}}px;position:relative;overflow:hidden;background:var(--p2);color:var(--p2)}
+.canvas img.hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.top{position:absolute;left:{{SAFE}}px;top:calc({{SAFE}}px * .55);font-size:17px;letter-spacing:.28em;font-weight:600;z-index:3}
+.copy{position:absolute;z-index:3;left:{{SAFE}}px;bottom:{{SAFE}}px;right:{{SAFE}}px}
+.kicker{font-size:14px;letter-spacing:.22em;font-weight:600;color:var(--p1);margin:0 0 18px}
+.headline{font-size:104px;line-height:.98;font-weight:800;letter-spacing:-.05em;margin:0 0 18px;text-shadow:0 4px 0 rgba(0,0,0,.12)}
+.sub{font-size:26px;line-height:1.5;margin:0 0 24px;font-weight:500}
+.cta{display:inline-block;background:var(--p2);color:var(--p0);border-radius:999px;padding:16px 34px;font-size:22px;font-weight:700;letter-spacing:.02em}
+.date{position:absolute;right:{{SAFE}}px;bottom:calc({{SAFE}}px + 10px);font-size:14px;letter-spacing:.12em;opacity:.78;z-index:3}
+.grad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04) 30%,rgba(0,0,0,.72) 100%);z-index:2}
+.p9x16 img.hero{height:70%}.p9x16 .grad{display:none}.p9x16 .copy{top:70%;bottom:auto;background:var(--p2);color:var(--p0);padding:22px {{SAFE}}px;left:0;right:0;height:30%;display:flex;flex-direction:column;justify-content:center}
+.p9x16 .headline{font-size:88px;color:var(--p0);text-shadow:none}.p9x16 .sub{font-size:24px;color:var(--p0);opacity:.78}.p9x16 .cta{background:var(--p0);color:var(--p2)}.p9x16 .date{color:var(--p0)}
+.p9x16 .top{color:var(--p2)}
+.p16x9 img.hero{left:44%;width:56%}.p16x9 .top{color:var(--p0)}.p16x9 .grad{background:linear-gradient(90deg,var(--p2) 0%,var(--p2) 46%,rgba(0,0,0,0) 66%)}
+.p16x9 .copy{right:auto;width:48%;top:50%;bottom:auto;transform:translateY(-50%);color:var(--p0)}.p16x9 .headline{font-size:110px;color:var(--p0);text-shadow:none}.p16x9 .sub{color:var(--p0);opacity:.78}.p16x9 .cta{background:var(--p0);color:var(--p2)}.p16x9 .date{color:var(--p0);left:{{SAFE}}px;right:auto;bottom:48px}
+.p1x1 .hero{object-position:center bottom;transform:scale(1.8);transform-origin:center bottom}.p1x1 .grad{background:rgba(122,46,42,.36)}.p1x1 .copy{top:50%;bottom:auto;transform:translateY(-38%);text-align:center;left:{{SAFE}}px;right:{{SAFE}}px}
+.p1x1 .headline{font-size:82px}.p1x1 .cta{background:var(--p2);color:var(--p0)}.p1x1 .kicker{color:var(--p2)}.p1x1 .date{color:var(--p2)}
+</style>
+</head>
+<body>
+<main class="canvas {{CLASS}}">
+  <img class="hero" src="{{IMAGE}}" alt="">
+  <div class="grad"></div>
+  <div class="top">{{BRAND}}</div>
+  <div class="copy">
+    <p class="kicker">{{PHASE}} / {{CAMPAIGN}}</p>
+    <h1 class="headline">{{HEADLINE}}</h1>
+    <p class="sub">{{SUBLINE}}</p>
+    <span class="cta">{{CTA}}</span>
+  </div>
+  <div class="date">{{DATE}} · {{PRODUCT}}</div>
+</main>
+</body>
+</html>

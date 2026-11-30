@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · 漫剧分镜板</title>
+<style>
+  :root{--paper:#efe8d8;--ink:#171512;--red:#8c4b3e;--muted:#776f63;--cream:#fffaf0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1800px;height:1400px;background:var(--paper);color:var(--ink);
+       font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",serif;overflow:hidden;
+       background-image:radial-gradient(#d9cfbc 0.7px,transparent 0.7px);background-size:7px 7px}
+  main{width:1800px;height:1400px;padding:58px 64px 44px;display:flex;flex-direction:column}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--ink);padding-bottom:24px}
+  .eyebrow{font:13px/1 "Helvetica Neue",sans-serif;letter-spacing:5px;color:var(--red)}
+  h1{font-size:56px;line-height:1.1;margin-top:18px;letter-spacing:-1px}
+  .meta{font-size:19px;color:var(--muted);margin-top:12px}
+  .stamp{text-align:right;border:2px solid var(--red);color:var(--red);padding:10px 16px;
+         font:13px/1.7 "Helvetica Neue",sans-serif;letter-spacing:2px;transform:rotate(-2deg)}
+  .stage{display:flex;gap:24px;flex:1;padding-top:28px;min-height:0;align-items:center}
+  .panels{display:flex;gap:22px}
+  .panel{width:432px}
+  .frame{position:relative;height:576px;background:#d8d0bf;border:2px solid var(--ink);overflow:hidden}
+  .frame img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.94) contrast(1.03)}
+  .bubble{position:absolute;left:20px;top:24px;max-width:300px;background:var(--cream);
+          border:2px solid var(--ink);border-radius:18px;padding:12px 16px 14px;
+          box-shadow:5px 5px 0 rgba(23,21,18,.18)}
+  .bubble:after{content:"";position:absolute;left:42px;bottom:-14px;width:18px;height:18px;
+                background:var(--cream);border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);
+                transform:rotate(45deg)}
+  .bubble.rival{left:auto;right:18px;border-radius:4px 18px 18px 18px}
+  .bubble.center{left:76px;right:76px;top:16px;max-width:none;text-align:center;border-radius:50% 50% 16px 16px}
+  .bubble.cover-right{left:auto;right:0;top:2px;width:236px;height:118px;max-width:none;padding:8px 10px;
+    border-radius:14px;font-size:14px;line-height:1.4}
+  .bubble.cover-right b,.bubble.cover-center b{font-size:10px;margin-bottom:4px}
+  .bubble.cover-right span,.bubble.cover-center span{font-size:15px;line-height:1.42}
+  .bubble.cover-center{left:86px;right:auto;top:2px;width:172px;height:120px;max-width:none;padding:9px 10px;
+    border-radius:14px;text-align:center}
+  .bubble b{display:block;font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--red);margin-bottom:7px}
+  .bubble span{font-size:19px;line-height:1.55}
+  .sfx{position:absolute;right:14px;bottom:14px;font:13px/1.2 "Helvetica Neue",sans-serif;
+       letter-spacing:2px;color:#fffaf0;background:rgba(23,21,18,.76);padding:7px 10px}
+  .caption{display:flex;align-items:baseline;gap:10px;border-bottom:1px solid #bdb3a1;padding:14px 0 12px}
+  .caption span{font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--red)}
+  .caption strong{font-size:19px;font-weight:600}
+  .caption em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted);border:1px solid #bdb3a1;padding:3px 7px}
+  .bottom{display:grid;grid-template-columns:1.16fr .94fr 1fr;gap:38px;margin-top:30px;
+          border-top:3px solid var(--ink);padding-top:22px}
+  .bcol h2{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--red);margin-bottom:12px}
+  .bible{list-style:none;display:grid;gap:8px}
+  .bible li{display:flex;align-items:baseline;gap:10px;border-bottom:1px dashed #c8beac;padding:8px 0}
+  .bible b{font-size:18px;min-width:58px}
+  .bible span{font-size:13px;line-height:1.5;color:var(--muted)}
+  .beat{display:grid;grid-template-columns:92px 1fr;gap:10px;border-bottom:1px dashed #c8beac;padding:8px 0}
+  .beat span{font:10px/1.4 "Helvetica Neue",sans-serif;letter-spacing:1px;color:var(--red)}
+  .beat p{font-size:13px;line-height:1.55;color:#4e4a42}
+  .story{font-size:14px;line-height:1.75;color:#4e4a42;min-height:92px}
+  .stats{display:flex;gap:22px;margin-top:14px;padding-top:10px;border-top:1px solid #c8beac}
+  .stats b{display:block;font-size:26px;line-height:1;color:var(--red)}
+  .stats span{font:10px/1.4 "Helvetica Neue",sans-serif;letter-spacing:1px;color:var(--muted)}
+  .closing{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #bdb3a1;margin-top:18px;padding-top:16px}
+  .closing span{font:10px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--red)}
+  .closing p{font-size:24px;line-height:1.45;margin-top:7px}
+  .closing .cstats{display:flex;gap:34px;text-align:right}
+  .closing .cstats b{display:block;font-size:30px;line-height:1;color:var(--red)}
+  .closing .cstats i{font:10px/1.4 "Helvetica Neue",sans-serif;font-style:normal;letter-spacing:1px;color:var(--muted)}
+  footer{display:flex;justify-content:space-between;border-top:3px solid var(--ink);margin-top:20px;padding-top:14px;
+         font:12px/1.4 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">YINGMAI / COMIC DRAMA STUDIO</div>
+      <h1>{{TITLE}}</h1>
+      <div class="meta">{{GENRE}} · 主角 {{LEAD}} · 3 张代表性关键帧</div>
+    </div>
+    <div class="stamp">角色锁<br>SCENESPINE<br>1K / LOW</div>
+  </header>
+  <section class="stage">
+    <div class="panels">{{PANELS}}</div>
+  </section>
+  <section class="bottom">
+    <div class="bcol">
+      <h2>3 FRAMES / 这一组怎么卖</h2>
+      {{BEAT_CARDS}}
+    </div>
+    <div class="bcol">
+      <h2>CHARACTER BIBLE / 角色锁</h2>
+      <ul class="bible">{{BIBLE}}</ul>
+      <div class="stats"><div><b>2</b><span>角色</span></div><div><b>6</b><span>叙事拍</span></div><div><b>3</b><span>代表帧</span></div></div>
+    </div>
+    <div class="bcol">
+      <h2>STORY / 故事切片与下一集</h2>
+      <p class="story">{{STORY}}</p>
+      <div class="stats"><div><b>3s</b><span>首帧钩子</span></div><div><b>1</b><span>未完成动作</span></div><div><b>0</b><span>伪造回执</span></div></div>
+    </div>
+  </section>
+  <section class="closing">
+    <div><span>NEXT EPISODE / 下一集钩子</span><p>“门外的电梯叮的一声，周砚第一次站起来。”</p></div>
+    <div class="cstats"><div><b>3</b><i>代表帧</i></div><div><b>6</b><i>完整分镜</i></div><div><b>2</b><i>角色锁</i></div></div>
+  </section>
+  <footer><span>真实关键帧 · 逐图复核 · 不把预览称为成片</span><span>YINGMAI / 02</span></footer>
+</main>
+</body>
+</html>

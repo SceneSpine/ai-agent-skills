@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+:root{--ink:#20231e;--muted:#697064;--paper:#efede7;--line:#d4d0c5;--accent:#6d7b61}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;width:1800px;min-height:1400px;padding:64px 70px 56px}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:30px}
+.kicker{font-size:17px;letter-spacing:.24em;color:var(--accent);margin-bottom:28px}
+h1{font-family:"Songti SC",Georgia,serif;font-size:64px;line-height:1.06;font-weight:500;margin:0;letter-spacing:-.03em}
+.intro{max-width:430px;font-size:20px;line-height:1.75;color:var(--muted);text-align:right}
+main{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:36px}
+section{min-width:0}
+img{width:100%;height:390px;object-fit:cover;display:block;background:#ddd;filter:saturate(.94)}
+.before img{object-fit:cover}
+.tag{font-size:14px;letter-spacing:.14em;color:var(--accent);margin-bottom:12px}
+h2{font-family:"Songti SC",Georgia,serif;font-size:27px;font-weight:500;margin:18px 0 8px}
+p{font-size:17px;line-height:1.65;color:var(--muted);margin:0 0 14px;min-height:84px}
+small{font-size:14px;color:#7d8478;border-top:1px solid var(--line);display:block;padding-top:10px}
+footer{display:flex;justify-content:space-between;margin-top:30px;border-top:1px solid var(--line);padding-top:18px;color:#7b8176;font-size:15px;letter-spacing:.05em}
+.note{margin-top:18px;font-size:15px;color:#7b8176}
+@media(max-width:900px){body{width:100%;padding:22px}h1{font-size:38px}.intro{text-align:left;margin-top:20px}header{display:block}main{grid-template-columns:1fr 1fr;gap:18px}img{height:230px}}
+@media(max-width:560px){main{grid-template-columns:1fr}h1{font-size:32px}img{height:280px}}
+</style>
+</head>
+<body>
+<header>
+  <div><div class="kicker">YINGMAI / INTERIOR VISUALIZER</div><h1>{{TITLE}}</h1></div>
+  <div class="intro">{{INTRO}}</div>
+</header>
+<main>{{PANELS}}</main>
+<div class="note">几何锁定是设计约束，不是施工图或户型测绘。AI 效果图用于方案沟通；落地前需现场复尺并由设计师确认水电、结构与消防条件。</div>
+<footer><span>影脉科技 · Harvey AI 工程与效率工坊</span><span>{{FOOTER}}</span></footer>
+</body>
+</html>

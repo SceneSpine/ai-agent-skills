@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · 导演分镜板</title>
+<style>
+  :root{--ink:#111310;--paper:#f0ede4;--muted:#8e9086;--gold:#cbb98d;--line:#34372f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1800px;height:1400px;background:var(--ink);color:var(--paper);
+       font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow:hidden}
+  main{width:1800px;height:1400px;padding:64px 72px 52px;display:flex;flex-direction:column}
+  header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:34px}
+  .eyebrow{font-size:16px;letter-spacing:5px;color:var(--muted);text-transform:uppercase}
+  h1{font-size:58px;line-height:1.08;font-weight:600;margin-top:20px;letter-spacing:-1px;max-width:1180px}
+  .meta{font-size:20px;color:var(--muted);margin-top:16px}
+  .mark{text-align:right;font-size:16px;line-height:1.9;color:var(--muted)}
+  .mark b{display:block;color:var(--gold);font-size:20px;letter-spacing:2px;font-weight:500}
+  .content{display:flex;gap:40px;flex:1;padding-top:42px;min-height:0}
+  .shots{display:flex;gap:32px}
+  .shot{width:400px;display:flex;flex-direction:column}
+  .phone{height:711px;background:#1b1d19;overflow:hidden;border:1px solid var(--line)}
+  .phone img{width:100%;height:100%;object-fit:cover;display:block}
+  .shotmeta{display:flex;align-items:flex-start;gap:14px;margin-top:18px}
+  .num{font-size:15px;color:var(--gold);letter-spacing:2px;padding-top:4px}
+  .shotmeta strong{display:block;font-size:20px;font-weight:500}
+  .shotmeta small{display:block;font-size:15px;color:var(--muted);margin-top:5px}
+  .state{margin-left:auto;font-size:13px;color:#a9b49d;border:1px solid #46503f;border-radius:20px;padding:4px 10px;white-space:nowrap}
+  .shot>p{font-size:18px;line-height:1.55;color:#c9c6ba;margin-top:14px;border-left:2px solid var(--gold);padding-left:12px}
+  aside{width:300px;border-left:1px solid var(--line);padding-left:34px;display:flex;flex-direction:column}
+  aside h2{font-size:13px;letter-spacing:3px;color:var(--muted);font-weight:500;margin-bottom:12px}
+  .hook{font-size:36px;line-height:1.35;color:var(--gold);margin-bottom:34px}
+  .brief{font-size:17px;line-height:1.75;color:#cecbbf;margin-bottom:34px}
+  .timeline{display:flex;height:42px;border:1px solid var(--line);margin-bottom:24px}
+  .timeline div{border-right:1px solid var(--line);padding:6px 8px;overflow:hidden}
+  .timeline div:last-child{border-right:0}
+  .timeline span{display:block;font-size:11px;color:var(--muted)}
+  .timeline b{display:block;font-size:12px;font-weight:500;white-space:nowrap}
+  .facts{margin-top:auto;font-size:15px;line-height:1.8;color:var(--muted)}
+  .facts b{color:var(--paper);font-weight:500}
+  footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:22px;font-size:14px;color:var(--muted);letter-spacing:1px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">YINGMAI / SHORT VIDEO DIRECTOR</div>
+      <h1>{{TITLE}}</h1>
+      <div class="meta">{{META}}</div>
+    </div>
+    <div class="mark"><b>导演分镜板</b>Keyframe Board<br>SceneSpine · 1K / low<br>影脉科技 Harvey AI 工坊</div>
+  </header>
+  <div class="content">
+    <section class="shots">{{PANELS}}</section>
+    <aside>
+      <h2>OPENING HOOK / 首屏钩子</h2>
+      <div class="hook">“{{HOOK}}”</div>
+      <h2>STORY / 一句话故事</h2>
+      <div class="brief">{{BRIEF}}</div>
+      <h2>BEAT MAP / 节拍</h2>
+      <div class="timeline">{{TIMELINE}}</div>
+      <div class="facts">
+        <b>安全区</b><br>{{SAFE}}<br><br>
+        <b>单一行动</b><br>{{CTA}}
+      </div>
+    </aside>
+  </div>
+  <footer><span>真实关键帧 · 尺寸与回执已校验 · 未复核镜头不冒充成片</span><span>YINGMAI / 01</span></footer>
+</main>
+</body>
+</html>

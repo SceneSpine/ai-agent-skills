@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>{{HEADLINE}}</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:{{W}}px;height:{{H}}px;overflow:hidden;background:#111}
+  .poster{position:relative;width:{{W}}px;height:{{H}}px;overflow:hidden;
+          font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#fff}
+  .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .veil{position:absolute;inset:0;background:
+    linear-gradient(0deg,rgba(10,9,7,.9) 0%,rgba(10,9,7,.62) 34%,rgba(10,9,7,.08) 68%,transparent 100%),
+    linear-gradient(90deg,rgba(10,9,7,.62) 0%,rgba(10,9,7,.18) 52%,transparent 78%)}
+  .top{position:absolute;left:6.5%;right:6.5%;top:5.6%;display:flex;justify-content:space-between;align-items:flex-start}
+  .kicker{font:700 17px/1 "Helvetica Neue",sans-serif;letter-spacing:5px;padding-bottom:10px;border-bottom:2px solid currentColor}
+  .index{font:600 15px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;opacity:.62}
+  .content{position:absolute;left:6.5%;right:6.5%;bottom:5.8%}
+  h1{font-size:clamp(84px,11.2vw,150px);line-height:1.0;letter-spacing:-4px;font-weight:800;text-shadow:0 8px 40px rgba(0,0,0,.38)}
+  h1 em{font-style:normal;display:inline;background:none}
+  .offer{font-size:clamp(28px,3.6vw,46px);line-height:1.3;font-weight:600;margin-top:24px;max-width:92%}
+  .info{display:flex;gap:34px;margin-top:22px;font-size:clamp(17px,2vw,25px);line-height:1.45;opacity:.9}
+  .info span b{display:block;font:10px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;opacity:.62;margin-bottom:5px}
+  .cta{display:inline-block;margin-top:26px;font-size:clamp(18px,2.2vw,28px);font-weight:700;padding:15px 26px;background:#fff;color:#111;letter-spacing:1px}
+  .fine{font-size:clamp(11px,1.15vw,15px);line-height:1.55;opacity:.62;margin-top:18px;max-width:86%}
+  .poster.festival .veil{background:
+    linear-gradient(0deg,rgba(48,6,8,.94) 0%,rgba(75,10,12,.6) 36%,rgba(75,10,12,.05) 70%,transparent 100%),
+    linear-gradient(90deg,rgba(48,6,8,.66) 0%,rgba(48,6,8,.15) 55%,transparent 80%)}
+  .poster.festival .kicker{color:#f0cf8a}
+  .poster.festival .cta{background:#f0cf8a;color:#3b090b}
+  .poster.launch .veil{background:
+    linear-gradient(0deg,rgba(5,7,5,.92) 0%,rgba(9,11,9,.54) 40%,transparent 74%),
+    linear-gradient(90deg,rgba(5,7,5,.7) 0%,rgba(5,7,5,.1) 60%,transparent 82%)}
+  .poster.launch .kicker{color:#c7f23a}
+  .poster.launch .cta{background:#c7f23a;color:#111}
+  .poster.launch h1{font-weight:800;letter-spacing:-3px}
+  .poster.store .veil{background:
+    linear-gradient(0deg,rgba(248,241,226,.97) 0%,rgba(248,241,226,.82) 38%,rgba(248,241,226,.08) 72%,transparent 100%),
+    linear-gradient(90deg,rgba(248,241,226,.75) 0%,rgba(248,241,226,.24) 56%,transparent 82%)}
+  .poster.store{color:#1d2a20}
+  .poster.store .kicker{color:#2f5d3d}
+  .poster.store h1{font-family:Georgia,"Songti SC","Noto Serif CJK SC",serif;font-weight:600;letter-spacing:-1px;text-shadow:none}
+  .poster.store .cta{background:#2f5d3d;color:#fbf5e8}
+  .poster.course .veil{background:
+    linear-gradient(0deg,rgba(14,24,40,.95) 0%,rgba(18,31,50,.64) 38%,transparent 74%),
+    linear-gradient(90deg,rgba(14,24,40,.72) 0%,rgba(14,24,40,.12) 60%,transparent 84%)}
+  .poster.course .kicker{color:#ff8a4c}
+  .poster.course .cta{background:#ff8a4c;color:#101a29}
+  .poster.recruitment .veil{background:
+    linear-gradient(0deg,rgba(16,18,20,.95) 0%,rgba(20,23,26,.6) 40%,transparent 76%),
+    linear-gradient(90deg,rgba(16,18,20,.72) 0%,rgba(16,18,20,.1) 60%,transparent 84%)}
+  .poster.recruitment .kicker{color:#4d8dff}
+  .poster.recruitment .cta{background:#4d8dff;color:#fff}
+  .poster.opening .veil{background:
+    linear-gradient(0deg,rgba(54,24,15,.95) 0%,rgba(76,35,22,.62) 38%,transparent 74%),
+    linear-gradient(90deg,rgba(54,24,15,.7) 0%,rgba(54,24,15,.12) 60%,transparent 84%)}
+  .poster.opening .kicker{color:#f3cfa9}
+  .poster.opening .cta{background:#f3cfa9;color:#3d1a10}
+</style>
+</head>
+<body>
+<main class="poster {{STYLE}}">
+  <img class="bg" src="{{BG}}" alt="">
+  <div class="veil"></div>
+  <header class="top"><div class="kicker">{{KICKER}}</div><div class="index">{{INDEX}}</div></header>
+  <section class="content">
+    <h1><em>{{HEADLINE}}</em></h1>
+    <p class="offer">{{OFFER}}</p>
+    <div class="info">
+      <span><b>WHEN / 时间</b>{{DATE}}</span>
+      <span><b>WHERE / 地点</b>{{VENUE}}</span>
+    </div>
+    <div class="cta">{{CTA}}</div>
+    <p class="fine">{{FINE}}</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#101214}
+.thumb{position:relative;width:1280px;height:720px;overflow:hidden;font-family:"PingFang SC","Noto Sans SC",sans-serif;color:#F8F5EC}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scrim{position:absolute;inset:0}.right .scrim{background:linear-gradient(90deg,rgba(16,18,20,0) 0%,rgba(16,18,20,.08) 38%,rgba(16,18,20,.88) 70%,rgba(16,18,20,.98) 100%)}
+.left .scrim{background:linear-gradient(270deg,rgba(16,18,20,0) 0%,rgba(16,18,20,.05) 40%,rgba(16,18,20,.9) 72%,rgba(16,18,20,.98) 100%)}
+.grain{position:absolute;inset:0;opacity:.12;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.copy{position:absolute;top:120px;width:580px}.right .copy{right:64px}.left .copy{left:64px}
+.kicker{font-size:15px;letter-spacing:.32em;font-weight:600;opacity:.72;margin:0 0 30px}
+.overlay{font-size:112px;line-height:.95;font-weight:800;letter-spacing:-.05em;margin:0;text-shadow:0 4px 0 rgba(0,0,0,.22)}
+.accent{width:92px;height:9px;background:var(--accent);margin:30px 0 18px}
+.subline{font-size:25px;line-height:1.45;font-weight:600;color:var(--accent);margin:0;max-width:520px}
+.number{position:absolute;right:50px;top:32px;font:italic 104px/1 Georgia,serif;color:var(--accent);opacity:.88}
+.foot{position:absolute;left:64px;bottom:26px;font-size:12px;letter-spacing:.14em;opacity:.58}
+.label{position:absolute;right:64px;bottom:26px;font-size:12px;letter-spacing:.16em;color:var(--accent);opacity:.9}
+.left .label{left:auto;right:64px}
+</style>
+</head>
+<body>
+<main class="thumb {{LAYOUT}}" style="--accent:{{ACCENT}}">
+  <img class="bg" src="{{BG}}" alt="">
+  <div class="scrim"></div><div class="grain"></div>
+  <div class="number">{{NUMBER}}</div>
+  <div class="copy">
+    <p class="kicker">{{CHANNEL}}</p>
+    <p class="overlay">{{OVERLAY}}</p>
+    <div class="accent"></div>
+    <p class="subline">{{SUBLINE}}</p>
+  </div>
+  <div class="foot"><span>1280×720 / 16:9</span></div>
+  <div class="label">{{LABEL}}</div>
+</main>
+</body>
+</html>

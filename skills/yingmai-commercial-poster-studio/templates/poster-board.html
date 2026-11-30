@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>{{EVENT}} · 海报三版</title>
+<style>
+  :root{--paper:#f3efe6;--ink:#201f1b;--muted:#8b8477;--line:#d8d0c1;--red:#b84432}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1800px;height:1400px;background:var(--paper);color:var(--ink);
+       font-family:"PingFang SC","Microsoft YaHei",serif;overflow:hidden;
+       background-image:radial-gradient(#e2dacb .6px,transparent .6px);background-size:9px 9px}
+  main{width:1800px;height:1400px;padding:54px 64px 40px;display:flex;flex-direction:column}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:24px}
+  .eyebrow{font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:5px;color:var(--muted)}
+  h1{font-size:56px;line-height:1.08;margin-top:14px;letter-spacing:-1px}
+  .meta{font-size:19px;color:#6f6a60;margin-top:10px}
+  .stamp{text-align:right;font:12px/1.8 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--muted)}
+  .stamp b{display:block;font:24px/1.2 "PingFang SC",sans-serif;letter-spacing:0;color:var(--red)}
+  .stage{display:flex;gap:40px;flex:1;padding-top:20px;min-height:0;align-items:center;justify-content:center}
+  .cards{display:flex;gap:32px}
+  .card{width:520px}
+  .poster{width:520px;height:693px;background:#222;overflow:hidden;box-shadow:0 16px 40px rgba(40,30,18,.16)}
+  .poster.tall{height:693px}
+  .poster img{width:100%;height:100%;object-fit:cover;display:block}
+  .cap{border-top:1px solid var(--line);margin-top:14px;padding-top:10px}
+  .cap span{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--red)}
+  .cap b{display:block;font-size:21px;line-height:1.35;font-weight:500;margin-top:7px}
+  .bottom{display:grid;grid-template-columns:1.05fr 1fr 1.15fr;gap:42px;border-top:2px solid var(--ink);padding-top:20px;margin-top:22px}
+  .bottom h2{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--red);margin-bottom:10px}
+  .big{font-size:30px;line-height:1.4}
+  .fine{font-size:13px;line-height:1.65;color:#6f6a60;margin-top:10px}
+  .hier{font-size:14px;line-height:1.8;color:#5d584e}
+  .hier b{color:var(--ink)}
+  footer{display:flex;justify-content:space-between;border-top:2px solid var(--ink);padding-top:13px;font:11px/1.4 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">YINGMAI / COMMERCIAL POSTER STUDIO</div>
+      <h1>{{EVENT}}</h1>
+      <div class="meta">{{META}}</div>
+    </div>
+    <div class="stamp"><b>3 STYLES</b>ONE CAMPAIGN<br>EXACT PIXELS</div>
+  </header>
+  <section class="stage">
+    <div class="cards">{{CARDS}}</div>
+  </section>
+  <section class="bottom">
+    <div><h2>OFFER / 优惠信息</h2><div class="big">{{OFFER}}</div></div>
+    <div><h2>CTA / 单一行动</h2><div class="big">{{CTA}}</div><div class="fine">{{FINE}}</div></div>
+    <div><h2>INFO HIERARCHY / 版式规则</h2><p class="hier"><b>主标题 → 优惠与条件 → 时间 → 地点 → CTA → 小字。</b><br>三版不是换色：节日、发布、门店对应三种转化场景与语气。产品/人物始终让位于信息层级，小字必须可读。</p></div>
+  </section>
+  <footer><span>3 real backgrounds · exact 1080×1440 · editable HTML/SVG</span><span>YINGMAI / 06</span></footer>
+</main>
+</body>
+</html>

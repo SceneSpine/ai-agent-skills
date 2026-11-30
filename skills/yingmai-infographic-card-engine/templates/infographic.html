@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TOPIC}}</title>
+<style>
+:root{--ink:{{INK}};--muted:{{MUTED}};--ground:{{GROUND}};--accent:{{ACCENT}};--card:#fffdf7;--line:#c9c1b3}
+*{box-sizing:border-box}body{margin:0;background:var(--ground);color:var(--ink);font-family:"PingFang SC","Noto Sans SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.page{width:1200px;height:{{HEIGHT}}px;margin:0 auto;background:var(--ground);padding:56px 72px;position:relative;overflow:hidden}
+.page:before{content:"";position:absolute;inset:28px;border:1px solid rgba(0,0,0,.18);pointer-events:none}
+header{height:324px;display:flex;justify-content:space-between;align-items:flex-start;padding:8px 10px 0;border-bottom:1px solid var(--line)}
+.kicker{font-size:12px;letter-spacing:.32em;color:var(--accent);margin:0 0 18px;text-transform:uppercase}
+h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:54px;line-height:1.1;font-weight:600;margin:0 0 18px;max-width:900px;letter-spacing:-.02em}
+.sub{font-size:17px;color:var(--muted);line-height:1.6;margin:0}
+section{padding:38px 10px 0;position:relative}
+.hook{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;border-bottom:1px solid var(--line);padding-top:44px}
+.stat{font:italic 108px/1 Georgia,serif;color:var(--accent);letter-spacing:-.04em;margin:6px 0 16px}
+.hook h2{font-family:"Songti SC",serif;font-size:34px;line-height:1.3;font-weight:500;margin:0 0 16px}
+.hook p{font-size:19px;line-height:1.75;margin:0 0 14px;max-width:650px}
+.cite{font-size:12px;color:var(--muted);letter-spacing:.04em}
+.hook figure{margin:0}.hook img{width:100%;height:600px;object-fit:cover;display:block;filter:saturate(.95)}
+.hook figcaption{font-size:10px;letter-spacing:.2em;color:var(--muted);margin-top:8px}
+.context{border-bottom:1px solid var(--line)}
+.ctx-grid{display:grid;grid-template-columns:1fr .8fr .5fr;gap:40px;align-items:start}
+.ctx-grid h2,.act-head h2,.src-head h2,.mech-head h2{font-family:"Songti SC",serif;font-size:36px;line-height:1.3;font-weight:500;margin:0}
+.ctx-grid p,.act-head p,.src-head p,.mech-head p{font-size:17px;line-height:1.75;margin:0;color:#3f443b}
+.ctx-stat{font:italic 46px/1.1 Georgia,serif;color:var(--accent);text-align:right}
+.ctx-stat small{display:block;font:11px/1.4 sans-serif;color:var(--muted);letter-spacing:.05em;margin-top:6px}
+.mechanism{border-bottom:1px solid var(--line)}
+.mech-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:18px}
+.mech-grid{display:grid;grid-template-columns:1fr 330px;gap:26px}
+.mcards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mcard{background:var(--card);border:1px solid var(--line);padding:18px 16px;min-height:300px;display:flex;flex-direction:column}
+.mcard span{font:600 12px/1 sans-serif;color:var(--accent);letter-spacing:.12em}
+.mcard h3{font-size:17px;margin:16px 0 8px}.mcard p{font-size:13px;line-height:1.65;color:#474c43;margin:0}
+.mcard strong{font:italic 26px/1 Georgia,serif;color:var(--accent);margin-top:auto;padding-top:18px}
+.mcard small{font-size:10px;color:var(--muted);margin-top:5px}
+.mech-art{margin:0}.mech-art img{width:100%;height:300px;object-fit:cover}
+.actions{border-bottom:1px solid var(--line)}
+.act-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:10px}
+.actions ol{list-style:none;margin:0;padding:0}
+.actions li{display:grid;grid-template-columns:46px 1fr 190px;gap:18px;align-items:start;border-top:1px solid var(--line);padding:8px 0}
+.actions li span{font:600 14px/1.4 Georgia,serif;color:var(--accent);padding-top:3px}
+.actions li strong{display:block;font-size:19px;margin-bottom:4px}.actions li p{font-size:14px;line-height:1.6;margin:0;color:#454a41}
+.actions li small{font-size:10px;line-height:1.4;color:var(--muted);text-align:right;padding-top:4px}
+.sources{padding-bottom:10px}
+.src-head{display:grid;grid-template-columns:1fr 1fr .5fr;gap:40px;margin-bottom:18px}
+.src-grid{display:grid;grid-template-columns:1.45fr .55fr;gap:38px}
+.src-grid ol{list-style:none;margin:0;padding:0}
+.src-grid li{display:grid;grid-template-columns:38px 1fr 150px;gap:10px;border-top:1px dotted var(--line);padding:8px 0;font-size:12px;line-height:1.45}
+.src-grid li span{color:var(--accent);font-weight:600}.src-grid li p{margin:0}.src-grid li small{color:var(--muted);text-align:right}
+.urls{font-size:11px;line-height:1.6;color:var(--muted);border-left:1px solid var(--line);padding-left:22px}
+.urls strong{color:var(--ink);font-size:12px;letter-spacing:.12em}.urls ul{padding-left:14px;margin:8px 0 12px}.urls li{white-space:nowrap;font-size:12px}
+footer{position:absolute;left:82px;right:82px;bottom:44px;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between;font-size:11px;line-height:1.6;color:var(--muted);letter-spacing:.04em}
+@media(max-width:760px){.page{width:100%;height:auto;padding:28px 20px}.page:before{inset:10px}header{height:auto;flex-direction:column}.hook,.ctx-grid,.mech-head,.mech-grid,.act-head,.src-head,.src-grid{grid-template-columns:1fr}.stat{font-size:72px}.hook img{height:auto}.mech-art img{height:auto}.actions li{grid-template-columns:32px 1fr}.actions li small{grid-column:2;text-align:left}.sources{padding-bottom:70px}footer{position:static;margin-top:24px;flex-direction:column}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div><p class="kicker">INFOGRAPHIC · 一图看懂</p><h1>{{TOPIC}}</h1><p class="sub">受众：{{AUDIENCE}} · 每条数字可回到来源 · 阅读路径 5 段</p></div>
+  </header>
+  {{SECTIONS}}
+  <footer><span>来源与口径见「来源与方法」；不构成医疗、投资或法律建议。</span><span>信息长图 · 1200 px</span></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{CITY}} · Vlog 分镜</title>
+<style>
+:root{--ink:#f2eee5;--muted:#9da79b;--bg:#151917;--card:#202622;--line:#39433b;--accent:#d7a45f;--hot:#d96c4c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"PingFang SC","Noto Sans SC",sans-serif}
+.page{width:1800px;height:1400px;padding:54px 70px;position:relative;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:22px}
+.eyebrow{font-size:14px;letter-spacing:.32em;color:var(--muted);margin:0 0 12px}
+h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:40px;font-weight:500;line-height:1.15;margin:0 0 10px;max-width:1200px}
+.meta{font-size:16px;color:var(--muted);margin:0}
+.duration{font:italic 62px/1 Georgia,serif;color:var(--accent);white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 30px;margin-top:22px}
+.frame{margin:0;min-width:0}.frame.act2 .sid{background:var(--accent)}.frame.act3 .sid{background:var(--hot)}
+.visual{height:218px;position:relative;overflow:hidden;border:1px solid var(--line);background:#202622}
+.visual.mood{background-size:cover}
+.visual.card{background:linear-gradient(135deg,#232b26,#171c19)}
+.card:before{content:"";position:absolute;left:0;top:0;width:6px;height:100%;background:var(--accent);opacity:.7}
+.sid{position:absolute;left:12px;top:12px;background:#4d5b50;color:#fff;font:600 11px/1 sans-serif;letter-spacing:.12em;padding:6px 8px}
+.dur{position:absolute;right:12px;top:12px;font:600 11px/1 monospace;background:rgba(10,12,11,.7);padding:6px 7px}
+.live{position:absolute;left:12px;bottom:10px;font-size:9px;letter-spacing:.18em;color:#e9e3d6;background:rgba(0,0,0,.45);padding:4px 6px}
+.glyph{position:absolute;right:18px;bottom:12px;font:italic 60px/1 Georgia,serif;color:#5d6b5f;letter-spacing:-.06em}
+.card-note{position:absolute;left:18px;bottom:14px;font-size:10px;letter-spacing:.16em;color:#8b978c}
+figcaption{padding:8px 0 0;border-bottom:1px solid #303832}
+figcaption div{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+figcaption strong{font-size:18px;font-weight:600}figcaption span{font-size:11px;color:var(--accent);white-space:nowrap}
+figcaption p{font-size:12px;color:#c7cfc4;margin:4px 0 2px}figcaption small{display:block;font-size:10px;color:#7e8a80;margin-bottom:6px;line-height:1.35}
+.bottom{display:grid;grid-template-columns:1.45fr 1fr;gap:34px;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+.route{display:flex;align-items:flex-start;gap:0;margin-top:10px}
+.node{position:relative;flex:1;padding-right:22px}.node:not(:last-child):after{content:"";position:absolute;top:14px;left:38px;right:0;height:1px;background:linear-gradient(90deg,var(--accent),#536056)}
+.node span{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--accent);border-radius:50%;font:600 11px/1 sans-serif;color:var(--accent);background:var(--bg);position:relative;z-index:1}
+.node strong{display:block;font-size:14px;margin-top:10px;font-weight:500}
+.notes{font-size:12px;line-height:1.6;color:var(--muted)}
+.notes strong{color:var(--ink);font-size:15px;display:block;margin-bottom:4px}
+.tag{display:inline-block;border:1px solid var(--line);padding:5px 8px;font-size:10px;letter-spacing:.12em;color:var(--muted);margin:0 6px 6px 0}
+footer{margin-top:12px;border-top:1px solid var(--line);padding-top:9px;display:flex;justify-content:space-between;font-size:10px;color:#6f7b71;letter-spacing:.05em}
+@media(max-width:1000px){.page{width:100%;height:auto;padding:28px 20px}.grid{grid-template-columns:1fr 1fr}.visual{height:180px}.bottom{grid-template-columns:1fr}footer{position:static;margin-top:26px}.duration{font-size:40px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div><p class="eyebrow">YINGMAI / VLOG STORYBOARD · {{CITY}}</p><h1>{{TITLE}}</h1>
+    <p class="meta">{{SHOT_COUNT}} 镜头 · {{VIBE}} · 日落参考 {{SUNSET}}</p></div>
+    <div class="duration">{{DURATION}}</div>
+  </header>
+  <section class="grid">{{FRAMES}}</section>
+  <section class="bottom">
+    <div><p class="eyebrow">ROUTE / 路线顺序</p><div class="route">{{ROUTE}}</div>
+      <div style="margin-top:12px"><span class="tag">ESTABLISH</span><span class="tag">DETAIL</span><span class="tag">ACTION</span><span class="tag">CLOSING</span><span class="tag">{{ACTS}}</span></div>
+    </div>
+    <div class="notes"><strong>拍摄执行提示</strong>{{NOTES}}<br><br><span style="color:#c7cfc4">2 张真实氛围剧照 + 3 帧营地气氛板裁切 + 7 帧预制分镜卡；路线为顺序示意，不是导航时间。</span></div>
+  </section>
+  <footer><span>12-SHOT CINEMATIC STORYBOARD · HTML + LAYERED SVG</span><span>AI mood stills · not documentary footage · 影脉科技 Harvey AI 工坊</span></footer>
+</main>
+</body>
+</html>

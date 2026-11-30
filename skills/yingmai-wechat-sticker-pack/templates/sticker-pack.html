@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{PACK}} · 微信表情包</title>
+<style>
+  :root{--cream:#f4efe4;--ink:#1f2a24;--moss:#72806e;--line:#d8d0be;--coral:#d96f4f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1800px;height:1400px;background:var(--cream);color:var(--ink);
+       font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;overflow:hidden;
+       background-image:radial-gradient(#ddd4c2 .65px,transparent .65px);background-size:8px 8px}
+  main{width:1800px;height:1400px;padding:54px 64px 44px;display:flex;flex-direction:column}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:24px}
+  .eyebrow{font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:5px;color:var(--moss)}
+  h1{font-size:58px;line-height:1.06;margin-top:16px;letter-spacing:-1px}
+  .meta{font-size:19px;color:#6b7567;margin-top:12px}
+  .badge{text-align:right;font:12px/1.7 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--moss)}
+  .badge b{display:block;font:26px/1.2 "PingFang SC",sans-serif;letter-spacing:0;color:var(--ink)}
+  .stage{display:flex;gap:38px;flex:1;padding-top:34px;min-height:0}
+  .hero{width:430px}
+  .heroimg{width:430px;height:430px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+  .heroimg img{width:94%;height:94%;object-fit:contain}
+  .hero h2{font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--moss);margin-top:18px}
+  .hero p{font-size:15px;line-height:1.8;color:#5f695d;margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:800px;align-content:start}
+  .tile{background:#fff;border:1px solid var(--line);padding:8px 8px 6px;position:relative}
+  .sticker{height:158px;display:flex;align-items:center;justify-content:center;
+           background:linear-gradient(45deg,#f7f3ea 25%,transparent 25%,transparent 75%,#f7f3ea 75%),
+                      linear-gradient(45deg,#f7f3ea 25%,#fff 25%,#fff 75%,#f7f3ea 75%);
+           background-size:14px 14px;background-position:0 0,7px 7px}
+  .sticker img{max-width:100%;max-height:100%;object-fit:contain}
+  figcaption{display:flex;justify-content:space-between;align-items:baseline;padding:8px 4px 2px;border-top:1px solid #eee7d9;margin-top:6px}
+  figcaption b{font-size:18px;font-weight:500}
+  figcaption span{font:11px/1 "Helvetica Neue",sans-serif;color:#a6ac9f;letter-spacing:1px}
+  aside{width:300px;border-left:1px solid var(--line);padding-left:30px}
+  aside h3{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--moss);margin-bottom:14px}
+  aside .big{font-size:64px;line-height:1;letter-spacing:-2px;margin-bottom:6px}
+  aside .cap{font-size:15px;color:#6b7567;margin-bottom:28px}
+  .rules li{list-style:none;font-size:15px;line-height:1.65;color:#4e594f;padding:10px 0;border-bottom:1px dashed #d8d0be}
+  .rules li b{color:var(--ink)}
+  .quote{margin-top:30px;padding:18px;background:#1f2a24;color:#f2eadb;font-size:16px;line-height:1.8}
+  .quote small{display:block;color:#aab4a4;font:11px/1.5 "Helvetica Neue",sans-serif;letter-spacing:2px;margin-top:10px}
+  footer{display:flex;justify-content:space-between;border-top:2px solid var(--ink);padding-top:14px;
+         font:11px/1.4 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--moss)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">YINGMAI / WECHAT STICKER PACK</div>
+      <h1>{{PACK}}</h1>
+      <div class="meta">{{SUBJECT}} · {{STYLE}} · 16 枚 · 240×240</div>
+    </div>
+    <div class="badge"><b>{{COUNT}} / 16</b>REAL CELLS<br>PNG · TRANSPARENT-READY</div>
+  </header>
+  <section class="stage">
+    <div class="hero">
+      <div class="heroimg"><img src="{{HERO}}" alt="主视觉贴纸"></div>
+      <h2>HERO / 主视觉</h2>
+      <p>同一角色、同一套线条与配色。主视觉用于封面、详情页首图与聊天场景预览。</p>
+      <p>16 个单格由真实 4×4 格图裁切，全部输出 240×240 PNG；白底可去底，适合微信表情开放平台规格。</p>
+    </div>
+    <section class="grid">{{TILES}}</section>
+    <aside>
+      <h3>WHY IT WORKS</h3>
+      <div class="big">16</div>
+      <div class="cap">覆盖高频聊天情绪，而不是 16 张随机卖萌。</div>
+      <ul class="rules">
+        <li><b>角色锁</b><br>参考图固定脸、体型、配色与线条。</li>
+        <li><b>文案短</b><br>每枚 ≤4 字，聊天里一眼读完。</li>
+        <li><b>可抠图</b><br>纯白底 + 闭合轮廓，方便去底。</li>
+        <li><b>可编辑</b><br>HTML/SVG 可改标题、配色与排列。</li>
+      </ul>
+      <div class="quote">“不是做 16 张图，是做一套能在聊天里反复用的情绪工具。”<small>YINGMAI / PACK RULE</small></div>
+    </aside>
+  </section>
+  <footer><span>真实格图裁切 · 16 枚单格 · 逐图复核 · 不把预览称为成品</span><span>YINGMAI / 03</span></footer>
+</main>
+</body>
+</html>

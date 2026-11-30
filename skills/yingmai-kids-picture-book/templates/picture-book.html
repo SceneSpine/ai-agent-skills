@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · 双语绘本</title>
+<style>
+  :root{--paper:#f6f0e3;--ink:#2b3029;--sage:#73806b;--sand:#9a8f7c;--line:#ddd3c1}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1800px;height:1400px;background:var(--paper);color:var(--ink);
+       font-family:"PingFang SC","Microsoft YaHei","Noto Serif CJK SC",serif;overflow:hidden;
+       background-image:radial-gradient(#e2d9c8 .6px,transparent .6px);background-size:9px 9px}
+  main{width:1800px;height:1400px;padding:56px 68px 42px;display:flex;flex-direction:column}
+  header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--ink);padding-bottom:24px}
+  .eyebrow{font:12px/1 "Helvetica Neue",sans-serif;letter-spacing:5px;color:var(--sand)}
+  h1{font-size:56px;line-height:1.08;margin-top:14px;letter-spacing:-1px}
+  .en{font-family:Georgia,serif;font-style:italic;font-size:22px;color:#6f7568;margin-top:8px}
+  .badge{text-align:right;font:12px/1.8 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand)}
+  .badge b{display:block;font:54px/1 "PingFang SC",sans-serif;letter-spacing:-2px;color:var(--ink)}
+  .spreads{display:flex;gap:40px;padding-top:30px}
+  .spread{width:528px}
+  .pic{width:528px;height:528px;border:1px solid var(--line);background:#fff;overflow:hidden}
+  .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .txt{padding-top:16px}
+  .txt span{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand)}
+  .txt b{display:block;font-size:23px;line-height:1.55;font-weight:500;margin-top:9px}
+  .txt em{display:block;font-family:Georgia,serif;font-size:15px;line-height:1.6;color:#6f7568;margin-top:7px}
+  .arc{display:grid;grid-template-columns:1.08fr 1.22fr;gap:42px;align-items:center;margin-top:28px;
+       border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}
+  .arc h2{font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:3px;color:var(--sand);margin-bottom:9px}
+  .arc p{font-size:34px;line-height:1.45;letter-spacing:-.5px}
+  .chips{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+  .chips i{font-style:normal;display:flex;align-items:baseline;gap:6px;border:1px solid var(--line);padding:7px 8px;color:#5f695d}
+  .chips b{font:11px/1 "Helvetica Neue",sans-serif;color:var(--sand)}
+  .chips span{font-size:12px}
+  .bottom{display:flex;gap:44px;margin-top:24px;padding-top:0}
+  .spec{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:11px 30px;align-content:start}
+  .spec div{border-top:1px solid var(--line);padding-top:9px}
+  .spec span{display:block;font:11px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand);margin-bottom:4px}
+  .spec b{font-size:17px;font-weight:500}
+  .pubstrip{display:flex;align-items:flex-end;gap:54px;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
+  .pubstrip div b{display:block;font-size:40px;line-height:1;color:var(--ink)}
+  .pubstrip div span{display:block;font:10px/1.4 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand);margin-top:5px}
+  .pubstrip p{font-size:14px;line-height:1.7;color:#6f7568;margin-left:auto;max-width:640px;text-align:right}
+  .readnote{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+  .readnote span{display:block;font:10px/1 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand);margin-bottom:6px}
+  .readnote p{font-size:13px;line-height:1.65;color:#5f695d}
+  footer{display:flex;justify-content:space-between;margin-top:auto;padding-top:18px;font:11px/1.4 "Helvetica Neue",sans-serif;letter-spacing:2px;color:var(--sand)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <div class="eyebrow">YINGMAI / KIDS PICTURE BOOK</div>
+      <h1>{{TITLE}}</h1>
+      <div class="en">{{TITLE_EN}}</div>
+    </div>
+    <div class="badge"><b>12</b>PAGES · BILINGUAL<br>{{AGE}} 岁 · {{STYLE}}</div>
+  </header>
+  <section class="spreads">{{SPREADS}}</section>
+  <section class="arc">
+    <div><h2>MORAL / 给家长的一句话</h2><p>{{MORAL}}</p></div>
+    <div><h2>12-PAGE ARC / 故事结构</h2><div class="chips">{{CHIPS}}</div></div>
+  </section>
+  <section class="bottom">
+    <div class="spec">
+      <div><span>DELIVERY</span><b>12 页双语 HTML</b></div>
+      <div><span>PRINT</span><b>210 × 210 mm PDF</b></div>
+      <div><span>ART</span><b>3 张真实插画</b></div>
+      <div><span>TYPE</span><b>中文正文字号 17pt</b></div>
+      <div><span>SAFETY</span><b>无怪物 / 无血腥</b></div>
+      <div><span>SUPPORT</span><b>企微 1 对 1</b></div>
+    </div>
+  </section>
+  <section class="pubstrip">
+    <div><b>12</b><span>双语页面</span></div>
+    <div><b>3</b><span>真实插画</span></div>
+    <div><b>210</b><span>mm 方册</span></div>
+    <p>印刷前打样 · 1K 插画为屏幕预览 · 其余 9 页为可排版文本页</p>
+  </section>
+  <section class="readnote">
+    <div><span>READ-ALOUD / 共读提示</span><p>先读中文，再读英文；让孩子指认星星贴纸、小狐狸和黄雨靴。</p></div>
+    <div><span>SAFETY / 安全边界</span><p>无怪物、无血腥、无惩罚式说教；不收集儿童全名、学校、住址或生日。</p></div>
+    <div><span>PRINT / 印刷提醒</span><p>印刷前打样；1K 插画为屏幕预览，A3 300DPI 需更高分辨率重生成。</p></div>
+  </section>
+  <footer><span>封面 + 2 张样页为真实生成；其余 9 页为可排版文本页，不冒充已出图</span><span>YINGMAI / 04</span></footer>
+</main>
+</body>
+</html>

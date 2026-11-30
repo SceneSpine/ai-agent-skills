@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{YEAR}} 节气与营销日历</title>
+<style>
+:root{--p0:{{P0}};--p1:{{P1}};--p2:{{P2}}}
+*{box-sizing:border-box}body{margin:0;background:var(--p2);color:var(--p0);font-family:"PingFang SC","Noto Sans SC",sans-serif}
+.page{width:1080px;height:1440px;padding:64px 60px;position:relative;overflow:hidden}
+.page:before{content:"";position:absolute;inset:26px;border:1px solid var(--p0);opacity:.3}
+.kicker{font-size:12px;letter-spacing:.32em;color:var(--p1);margin:0 0 18px}
+h1{font-family:"Songti SC","Noto Serif SC",serif;font-size:58px;line-height:1.12;font-weight:600;margin:0 0 10px}
+.sub{font-size:17px;opacity:.65;margin:0 0 32px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 26px}
+.season{background:rgba(255,255,255,.36);border:1px solid rgba(0,0,0,.12);padding:18px 20px}
+.season h2{font:italic 44px/1 Georgia,serif;color:var(--p1);margin:0 0 12px}
+.season ul{list-style:none;margin:0;padding:0}
+.season li{display:grid;grid-template-columns:54px 80px 1fr;gap:8px;align-items:baseline;border-top:1px dotted rgba(0,0,0,.18);padding:6px 0;font-size:13px;line-height:1.35}
+.season time{font:11px/1.4 monospace;color:var(--p1)}.season span{font-weight:600}.season small{opacity:.55;font-size:10px}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.phase{border-top:2px solid var(--p0);padding:12px 4px 0}.phase small{font-size:10px;letter-spacing:.2em;color:var(--p1)}.phase strong{display:block;font:16px/1.4 Georgia,serif;margin:5px 0}.phase p{font-size:10px;line-height:1.5;opacity:.62;margin:0}
+footer{position:absolute;left:64px;right:64px;bottom:44px;border-top:1px solid rgba(0,0,0,.2);padding-top:14px;display:flex;justify-content:space-between;font-size:11px;opacity:.6;line-height:1.5}
+</style>
+</head>
+<body>
+<main class="page">
+  <p class="kicker">YINGMAI / SEASONAL CALENDAR · {{BRAND}}</p>
+  <h1>{{YEAR}} 节气与大促日历</h1>
+  <p class="sub">主推节点：{{CAMPAIGN}} · 节气为参考日期，农历节日与平台机制以官方为准</p>
+  <section class="grid">{{SEASONS}}</section>
+  <section class="phases">{{PHASES}}</section>
+  <footer><span>24 节气 + 9 个商业节点 + 主推活动</span><span>影脉科技 Harvey AI 工坊 · 1080×1440</span></footer>
+</main>
+</body>
+</html>
